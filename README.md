@@ -1,5 +1,7 @@
 # AlmaLinux Bootc + K3s Air-Gapped Installer
 
+> **Status: parked** (Nov 2026). Not in active development; fixes only if something breaks.
+
 Automated builder for a bootable ISO that installs an air-gapped AlmaLinux system in **bootc** mode with a pre-configured single-node K3s Kubernetes cluster.
 
 ## Features
