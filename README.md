@@ -15,7 +15,7 @@ Automated builder for a bootable ISO that installs an air-gapped AlmaLinux syste
 2. Run `./build-airgap-bootc-k3s.sh` on an internet-connected machine (requires Podman and sudo).
 3. The ISO will be in `./output/`.
 4. Write ISO to USB: `dd if=output/*.iso of=/dev/sdX bs=4M status=progress && sync`
-5. Boot the target machine from USB — installation is fully automated.
+5. Boot the target machine from USB. The installation is fully automated.
 
 ## Post-Install
 - SSH access locked to jump box (configure keys/firewall)
